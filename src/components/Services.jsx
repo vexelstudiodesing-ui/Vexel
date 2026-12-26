@@ -10,7 +10,7 @@ function Servicios({ language }) {
             numero: "01",
             titulo: text.elementos.identidadVisual.titulo,
             descripcion: text.elementos.identidadVisual.descripcion,
-            etiquetas: ["LOGOTIPOS", "BRANDBOOK"],
+            etiquetas: text.elementos.identidadVisual.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <rect x="4" y="4" width="16" height="16" fill="#D92684" stroke="#23112B" strokeWidth="2" />
@@ -23,7 +23,7 @@ function Servicios({ language }) {
             numero: "02",
             titulo: text.elementos.disenoWeb.titulo,
             descripcion: text.elementos.disenoWeb.descripcion,
-            etiquetas: ["UI/UX", "LANDING PAGES"],
+            etiquetas: text.elementos.disenoWeb.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <rect x="3" y="4" width="18" height="14" fill="#FFCD6D" stroke="#23112B" strokeWidth="2" />
@@ -37,7 +37,7 @@ function Servicios({ language }) {
             numero: "03",
             titulo: text.elementos.redesSociales.titulo,
             descripcion: text.elementos.redesSociales.descripcion,
-            etiquetas: ["SOCIAL KITS", "MOTION"],
+            etiquetas: text.elementos.redesSociales.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <rect x="4" y="5" width="16" height="12" fill="#FF4BB0" stroke="#23112B" strokeWidth="2" />
@@ -50,7 +50,7 @@ function Servicios({ language }) {
             numero: "04",
             titulo: text.elementos.MotionGraphics.titulo,
             descripcion: text.elementos.MotionGraphics.descripcion,
-            etiquetas: ["CONSULTORÍA", "CAMPAÑAS"],
+            etiquetas: text.elementos.MotionGraphics.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <path d="M4 18L9 13L13 17L20 8" stroke="#D92684" strokeWidth="3" strokeLinecap="square" />
@@ -63,7 +63,7 @@ function Servicios({ language }) {
             numero: "05",
             titulo: text.elementos.packaging.titulo,
             descripcion: text.elementos.packaging.descripcion,
-            etiquetas: ["PACKAGING", "CATÁLOGOS"],
+            etiquetas: text.elementos.packaging.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <rect x="3" y="4" width="18" height="16" fill="#FFFFFF" stroke="#23112B" strokeWidth="2" />
@@ -77,7 +77,7 @@ function Servicios({ language }) {
             numero: "06",
             titulo: text.elementos.desarrolloFrontend.titulo,
             descripcion: text.elementos.desarrolloFrontend.descripcion,
-            etiquetas: ["HTML/CSS/JS", "RESPONSIVE"],
+            etiquetas: text.elementos.desarrolloFrontend.etiquetas,
             icono: (
                 <svg viewBox="0 0 24 24" fill="none">
                     <path d="M8 7L3 12L8 17" stroke="#FFCD6D" strokeWidth="2.5" strokeLinecap="square" />

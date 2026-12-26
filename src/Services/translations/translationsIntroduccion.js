@@ -5,8 +5,7 @@ const translations = {
             titulo: [
                 "DISEÑO",
                 "ESTRATÉGICO &",
-                "SOLUCIONES",
-                "DIGITALES",
+                "SOLUCIONES DIGITALES",
                 "A MEDIDA"
             ],
             descripcion: "Construimos identidades de marca memorables, creatividad sin límites y experiencias digitales diseñadas para potenciar tu negocio.",
@@ -20,8 +19,7 @@ const translations = {
             titulo: [
                 "DESIGN",
                 "STRATEGY &",
-                "DIGITAL",
-                "SOLUTIONS",
+                "DIGITAL SOLUTIONS",
                 "MADE TO MEASURE"
             ],
             descripcion: "We build memorable brand identities, limitless creativity, and digital experiences designed to empower your business.",

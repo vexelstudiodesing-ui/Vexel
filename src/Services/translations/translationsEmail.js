@@ -20,7 +20,7 @@ const translations = {
                 identidadVisual: "Identidad Visual",
                 disenoWeb: "Diseño Web y UI/UX",
                 redesSociales: "Contenido y Social Media",
-                estrategiaDigital: "Estrategia Digital",
+                MotionGraphics: "Motion Graphics & Animación",
                 packaging: "Packaging y Editorial",
                 desarrolloFrontend: "Desarrollo Frontend",
                 otro: "Otro"
@@ -61,7 +61,7 @@ const translations = {
                 identidadVisual: "Visual Identity",
                 disenoWeb: "Web Design & UI/UX",
                 redesSociales: "Content & Social Media",
-                estrategiaDigital: "Digital Strategy",
+                MotionGraphics: "Motion Graphics & Animación",
                 packaging: "Packaging & Editorial Design",
                 desarrolloFrontend: "Frontend Development",
                 otro: "Other"

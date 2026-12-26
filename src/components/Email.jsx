@@ -145,7 +145,7 @@ function Email({ language }) {
                                 </option>
 
                                 <option value="Estrategia Digital">
-                                    {text.servicios.estrategiaDigital}
+                                    {text.servicios.MotionGraphics}
                                 </option>
 
                                 <option value="Packaging y Editorial">
